@@ -14,5 +14,4 @@ public class Calculadora {
                         return this.numero1 + this.numero2;
                     }
 
-                    git add
 }
