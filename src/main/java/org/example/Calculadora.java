@@ -17,6 +17,15 @@ public class Calculadora {
 
 
                     public double restar(){
+
                         return numero1 - numero2;
                     }
+
+                    public double multiplicar(){
+                        return numero1 * numero2;
+                    }
 }
+
+
+
+
